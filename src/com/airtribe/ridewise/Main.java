@@ -113,7 +113,7 @@ public class Main {
         Rider rider = riderService.registerRider(name, location);
         System.out.println("Rider registered successfully: " + rider);
     }
-
+ 
     private static void addDriver() {
         System.out.print("Enter driver name: ");
         String name = scanner.nextLine().trim();
